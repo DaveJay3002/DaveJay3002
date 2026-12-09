@@ -29,18 +29,14 @@ Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hour
 - **Workflow automation.** n8n and Claude where AI earns its place (triage, extraction, follow-ups), with retries, logging and alerts so nothing fails silently.
 - **AgentOps.** Regression tests, monitoring and monthly tuning after launch, so agents improve instead of drifting.
 
-## Selected work
+## Live demos
 
-All demos use fictional businesses and synthetic data. The source repositories are private; a walkthrough and case study are available on request.
+Both run on fictional businesses and synthetic data. Try them yourself.
 
-| Project | What it does | Built with | Evidence | Access |
-|---|---|---|---|---|
-| **ClinicLine · "Maya"** | Voice receptionist for a fictional dental clinic: books, moves and cancels in a real calendar, enforces the clinic's policies and routes emergencies | Vapi, Python, Cloudflare Workers, Google Calendar | 44 automated tests | [Live demo](https://davesailabs.com/demos/clinicline) · case study on request |
-| **Site concierge** | The chat and voice concierge on davesailabs.com: answers from the service catalogue, recommends a package, books discovery calls | Claude, Vapi, Cloudflare Pages Functions, HubSpot | Evals: 29 of 30 scenarios pass | [Live on davesailabs.com](https://davesailabs.com) |
-| **NightShift Ops** | Overnight guest-message triage for hospitality: Claude classifies and drafts, a human approves in Slack | n8n, Claude, Docker | Intent accuracy 96.7% · 6/6 chaos tests | Case study on request |
-| **SiteSage** | E-commerce chatbot for a fictional coffee roaster: answers only from store policy, looks up orders, starts returns, recommends products | Python, FastAPI, retrieval, guardrails | Evals 88–100% across runs | Case study on request |
-| **HelpHive** | Salesforce Agentforce service agent: troubleshoots from knowledge, checks warranties, orders parts, escalates safety issues; built entirely as source | Agentforce, Apex, Flow, SFDX | Compiles as an SFDX project; org deployment pending | Case study on request |
-| **Front Desk kit** | Turns the voice receptionist into a configurable product: one tenant config per business, with presets for dental, medical, home services and property management | Cloudflare Workers, Vapi, Google Calendar | In development | Case study on request |
+| Demo | What it does | Built with |
+|---|---|---|
+| **[Maya, voice receptionist](https://davesailabs.com/demos/clinicline)** | Answers calls for a fictional dental clinic: books, moves and cancels appointments in a real calendar, enforces the clinic's policies and routes emergencies | Vapi, Cloudflare Workers, Google Calendar |
+| **[Site concierge](https://davesailabs.com)** | The chat and voice concierge on davesailabs.com: answers from the service catalogue, recommends a package and books discovery calls | Claude, Vapi, Cloudflare Pages Functions |
 
 ## Credentials
 
@@ -75,17 +71,15 @@ All demos use fictional businesses and synthetic data. The source repositories a
 ![Docker](https://img.shields.io/badge/Docker-0c1222?style=flat-square&logo=docker&logoColor=c9a55a)
 ![HubSpot](https://img.shields.io/badge/HubSpot-0c1222?style=flat-square&logo=hubspot&logoColor=c9a55a)
 
-## Earlier open-source work
+## Open-source projects
 
-<details>
-<summary>Projects from before Dave's AI Labs</summary>
-
-- [Indian Constitution RAG chatbot](https://github.com/DaveJay3002/indian-constitution-rag-chatbot): retrieval-augmented Q&A over the Constitution of India, with cited sections and streaming answers (LangChain, Streamlit).
-- [OpenInfraETL](https://github.com/DaveJay3002/OpenInfraETL): an end-to-end ETL pipeline with FastAPI endpoints that extracts, normalises and serves public real-estate project data.
-- [MarketPulse-AI](https://github.com/DaveJay3002/MarketPulse-AI): market-trend insights from news sentiment analysis and data visualisation.
-- [RapidRes](https://github.com/DaveJay3002/RapidRes): a voice-enabled booking assistant designed for elderly and differently-abled users.
-
-</details>
+| Project | What it is | Built with |
+|---|---|---|
+| [Indian Constitution RAG chatbot](https://github.com/DaveJay3002/indian-constitution-rag-chatbot) | Retrieval-augmented Q&A over the Constitution of India, with cited sections and streaming answers | LangChain, Streamlit |
+| [MissionMind](https://github.com/DaveJay3002/missionmind) | An AI task manager with agentic scheduling | FastAPI, LangGraph |
+| [OpenInfraETL](https://github.com/DaveJay3002/OpenInfraETL) | An end-to-end ETL pipeline that extracts, normalises and serves public real-estate project data | Python, FastAPI |
+| [MarketPulse-AI](https://github.com/DaveJay3002/MarketPulse-AI) | Market-trend insights from news sentiment analysis and data visualisation | Python, NLP |
+| [RapidRes](https://github.com/DaveJay3002/RapidRes) | A voice-enabled booking assistant designed for elderly and differently-abled users | Python, speech, intent detection |
 
 ---
 
