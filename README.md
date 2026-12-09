@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Dave's AI Labs: AI agents that answer, book and sell" width="100%">
+  <img src="assets/banner.png" alt="Jay Dave, AI Consultant and Founder of Dave's AI Labs: AI agents that answer, book and sell" width="100%">
 </p>
 
 # Jay Dave — AI Consultant · Founder, Dave's AI Labs

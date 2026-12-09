@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Source for assets/banner.png. Render: see assets/banner-src/README.md -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+  :root { --ink:#0c1222; --ink2:#141d33; --gold:#c9a55a; --gold-l:#e3c88b; --gold-d:#9c7b3a; --ivory:#f4efe4; --muted:#b3b6c2; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1200px; height:300px; overflow:hidden; background:var(--ink); }
+  .b { position:relative; width:1200px; height:300px; overflow:hidden;
+       background:
+         radial-gradient(520px 300px at 88% 40%, rgba(201,165,90,.16), transparent 70%),
+         radial-gradient(600px 340px at 0% 100%, rgba(40,58,100,.55), transparent 70%),
+         linear-gradient(135deg, #0a0f1d 0%, #111a2e 55%, #0c1222 100%); }
+  .grid { position:absolute; inset:0;
+          background-image: radial-gradient(rgba(227,200,139,.13) 1px, transparent 1.2px);
+          background-size: 22px 22px;
+          mask-image: linear-gradient(90deg, transparent 0%, #000 45%, #000 100%);
+          -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%, #000 100%); }
+  .frame { position:absolute; inset:12px; border:1px solid rgba(201,165,90,.32); border-radius:10px; }
+  .corner { position:absolute; width:18px; height:18px; border-color:var(--gold); border-style:solid; opacity:.9; }
+  .tl { top:12px; left:12px; border-width:2px 0 0 2px; border-top-left-radius:10px; }
+  .br { bottom:12px; right:12px; border-width:0 2px 2px 0; border-bottom-right-radius:10px; }
+  .left { position:absolute; left:64px; top:0; height:300px; display:flex; align-items:center; gap:34px; }
+  .mono { width:104px; height:104px; border-radius:50%; flex:none; position:relative;
+          border:1.5px solid var(--gold);
+          background: radial-gradient(circle at 35% 30%, rgba(227,200,139,.18), rgba(12,18,34,0) 70%);
+          display:flex; align-items:center; justify-content:center;
+          box-shadow: 0 0 0 7px rgba(201,165,90,.07), 0 0 40px rgba(201,165,90,.12); }
+  .mono::after { content:""; position:absolute; inset:7px; border-radius:50%; border:1px solid rgba(201,165,90,.35); }
+  .mono span { font-family:'Cormorant Garamond', serif; font-weight:600; font-size:62px; color:var(--gold-l); line-height:1; margin-top:-4px; }
+  .eyebrow { font-family:Inter, sans-serif; font-weight:600; font-size:12.5px; letter-spacing:.32em; color:var(--gold); text-transform:uppercase; display:flex; align-items:center; gap:12px; }
+  .eyebrow i { display:inline-block; width:28px; height:1px; background:var(--gold); opacity:.7; }
+  h1 { font-family:'Cormorant Garamond', serif; font-weight:600; font-size:62px; color:var(--ivory); letter-spacing:.005em; line-height:1; margin:12px 0 8px; }
+  h1 em { font-style:normal; color:var(--gold-l); }
+  .role { font-family:Inter, sans-serif; font-weight:500; font-size:17px; color:var(--ivory); opacity:.92; }
+  .role b { color:var(--gold); font-weight:500; padding:0 6px; }
+  .tag { font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:500; font-size:23px; color:var(--muted); margin-top:12px; }
+  .right { position:absolute; right:58px; top:58px; width:390px; height:184px; }
+  .url { position:absolute; right:40px; bottom:30px; font-family:Inter, sans-serif; font-size:12.5px; letter-spacing:.18em; color:var(--gold); opacity:.85; }
+  .pills { position:absolute; right:40px; top:34px; display:flex; gap:8px; }
+  .pills span { font-family:Inter, sans-serif; font-size:11px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; color:var(--gold-l);
+                border:1px solid rgba(201,165,90,.4); border-radius:999px; padding:5px 11px; background:rgba(12,18,34,.55); }
+</style>
+</head>
+<body>
+<div class="b">
+  <div class="grid"></div>
+  <div class="frame"></div><div class="corner tl"></div><div class="corner br"></div>
+
+  <div class="left">
+    <div class="mono"><span>D</span></div>
+    <div>
+      <div class="eyebrow"><i></i>Dave's AI Labs</div>
+      <h1>Jay Dave</h1>
+      <div class="role">AI Consultant<b>·</b>Founder</div>
+      <div class="tag">AI agents that answer, book and sell.</div>
+    </div>
+  </div>
+
+  <div class="pills"><span>Voice</span><span>Chat</span><span>Agentforce</span><span>Automation</span></div>
+  <svg class="right" id="viz" viewBox="0 0 390 184" xmlns="http://www.w3.org/2000/svg"></svg>
+  <div class="url">DAVESAILABS.COM</div>
+</div>
+
+<script>
+// Voice waveform (left) that resolves into an agent graph (right): "a call becomes an action".
+const svg = document.getElementById('viz'), NS = 'http://www.w3.org/2000/svg';
+const el = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); svg.appendChild(e); return e; };
+const defs = el('defs', {});
+defs.innerHTML = `
+  <linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#9c7b3a" stop-opacity=".15"/><stop offset=".55" stop-color="#c9a55a"/><stop offset="1" stop-color="#e3c88b"/></linearGradient>
+  <radialGradient id="ng"><stop offset="0" stop-color="#e3c88b"/><stop offset="1" stop-color="#c9a55a"/></radialGradient>`;
+const cy = 92, n = 38;
+for (let i = 0; i < n; i++) {
+  const x = 4 + i * 6;
+  const env = Math.sin(Math.PI * (i + 1) / (n + 1));
+  const h = 6 + 70 * env * (0.55 + 0.45 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * 0.6)));
+  el('rect', { x, y: cy - h / 2, width: 2.6, height: h, rx: 1.3, fill: 'url(#wg)', opacity: 0.35 + 0.65 * (i / n) });
+}
+const nodes = [[262, 92, 9], [318, 44, 6.5], [330, 104, 6.5], [306, 152, 6.5], [376, 72, 5], [380, 136, 5]];
+const edges = [[0,1],[0,2],[0,3],[1,4],[2,4],[2,5],[3,5]];
+el('line', { x1: 232, y1: cy, x2: nodes[0][0], y2: cy, stroke: '#c9a55a', 'stroke-width': 1.4, 'stroke-dasharray': '2 4', opacity: .8 });
+for (const [a, b] of edges) el('line', { x1: nodes[a][0], y1: nodes[a][1], x2: nodes[b][0], y2: nodes[b][1], stroke: '#c9a55a', 'stroke-width': 1.1, opacity: .55 });
+nodes.forEach(([x, y, r], i) => {
+  el('circle', { cx: x, cy: y, r: r + 6, fill: '#c9a55a', opacity: i === 0 ? .14 : .07 });
+  el('circle', { cx: x, cy: y, r, fill: i === 0 ? 'url(#ng)' : '#0c1222', stroke: '#e3c88b', 'stroke-width': 1.4 });
+});
+// tiny check mark in the hub = "booked"
+el('path', { d: 'M257.5 92.5 l3 3 l6 -6.5', fill: 'none', stroke: '#0c1222', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+</script>
+</body>
+</html>
