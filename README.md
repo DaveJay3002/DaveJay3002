@@ -6,7 +6,7 @@
 
 **I build AI agents that answer, book and sell for small businesses and Salesforce teams: by voice, by chat and inside Salesforce. Every one is tested before it talks to your customers.**
 
-I founded [Dave's AI Labs](https://davesailabs.com), an independent AI studio, after working as an AI Engineer Associate at a global Salesforce and commerce partner, where I built production Agentforce agents, including an Agentforce Voice scheduling agent for a US home-services company. I take on a small number of clients at a time. You work with me directly, from the first conversation to long after launch, and everything I build is documented and yours to keep.
+I founded [Dave's AI Labs](https://davesailabs.com), an independent AI studio, after working as an AI Engineer at a global Salesforce and commerce partner, where I built production Agentforce agents, including an Agentforce Voice scheduling agent for a US home-services company. I take on a small number of clients at a time. You work with me directly, from the first conversation to long after launch, and everything I build is documented and yours to keep.
 
 Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hours.
 
@@ -31,12 +31,13 @@ Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hour
 
 ## Live demos
 
-Both run on fictional businesses and synthetic data. Try them yourself.
+All three run on fictional businesses and synthetic data. Try them yourself.
 
 | Demo | What it does | Built with |
 |---|---|---|
 | **[Maya, voice receptionist](https://davesailabs.com/demos/clinicline)** | Answers calls for a fictional dental clinic: books, moves and cancels appointments in a real calendar, enforces the clinic's policies and routes emergencies | Vapi, Cloudflare Workers, Google Calendar |
-| **[Site concierge](https://davesailabs.com)** | The chat and voice concierge on davesailabs.com: answers from the service catalogue, recommends a package and books discovery calls | Claude, Vapi, Cloudflare Pages Functions |
+| **[SiteSage, e-commerce chatbot](https://davesailabs.com/demos/sitesage)** | Answers shopper questions with source citations, verifies order lookups, enforces return policies in code and blocks invented prices or unconfirmed claims | Gemini / Claude, BM25 retrieval, Cloudflare Pages Functions |
+| **[Site concierge](https://davesailabs.com)** | The chat and voice concierge on davesailabs.com: answers from the service catalogue, recommends a package and captures consented leads | Gemini / Claude, Vapi, Cloudflare Pages Functions |
 
 ## Credentials
 
