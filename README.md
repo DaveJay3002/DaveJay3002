@@ -31,11 +31,13 @@ Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hour
 
 ## Live demos
 
-All three run on fictional businesses and synthetic data. Try them yourself.
+All five run on fictional businesses and synthetic data. Try them yourself.
 
 | Demo | What it does | Built with |
 |---|---|---|
-| **[Maya, voice receptionist](https://davesailabs.com/demos/clinicline)** | Answers calls for a fictional dental clinic: books, moves and cancels appointments in a real calendar, enforces the clinic's policies and routes emergencies | Vapi, Cloudflare Workers, Google Calendar |
+| **[Maya, dental receptionist](https://davesailabs.com/demos/clinicline)** | Answers calls for a fictional dental studio (Vervain Dental Studio): books, moves and cancels appointments in a real calendar, enforces the 1-hour policy and routes emergencies | Vapi, Cloudflare Workers, Google Calendar |
+| **[Sofia, Italian law studio](https://davesailabs.com/demos/studio-legale)** | Formal Italian (*Lei*) legal intake for a fictional Milan law firm: routes civil/criminal/family/labor matters, enforces GDPR consent & Milan *pausa pranzo*, refuses legal advice and streams a live dossier | Vapi, Azure Neural IT, Deepgram, Cloudflare Workers |
+| **[Solís, bilingual HVAC dispatch](https://davesailabs.com/demos/hvac-dispatch)** | Two-caller Spanish/English HVAC demo: customer intake (Lucía) + Spanish technician PIN-gated ETA confirmation (Carlos) with gas-leak 911 guardrail and zero false confirmations | Vapi, Azure Neural ES/EN, Cloudflare Workers |
 | **[SiteSage, e-commerce chatbot](https://davesailabs.com/demos/sitesage)** | Answers shopper questions with source citations, verifies order lookups, enforces return policies in code and blocks invented prices or unconfirmed claims | Gemini / Claude, BM25 retrieval, Cloudflare Pages Functions |
 | **[Site concierge](https://davesailabs.com)** | The chat and voice concierge on davesailabs.com: answers from the service catalogue, recommends a package and captures consented leads | Gemini / Claude, Vapi, Cloudflare Pages Functions |
 
