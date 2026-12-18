@@ -15,7 +15,7 @@ Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hour
 | | |
 |---|---|
 | **Website** | [davesailabs.com](https://davesailabs.com): the site is the demo; talk to the concierge |
-| **Hear Maya** | [Live voice receptionist demo](https://davesailabs.com/demos/clinicline) for a fictional dental clinic |
+| **Live Demos** | [Maya (Dental)](https://davesailabs.com/demos/clinicline/) · [Solís (Bilingual HVAC)](https://davesailabs.com/demos/hvac-dispatch/) · [Sofia (Italian Legal)](https://davesailabs.com/demos/studio-legale/) · [SiteSage (E-commerce)](https://davesailabs.com/demos/sitesage/) |
 | **Email** | [jay@davesailabs.com](mailto:jay@davesailabs.com) |
 | **LinkedIn** | [linkedin.com/in/davejay3002](https://www.linkedin.com/in/davejay3002/) |
 
@@ -31,15 +31,15 @@ Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hour
 
 ## Live demos
 
-All five run on fictional businesses and synthetic data. Try them yourself.
+All five are live, tested end-to-end, and run on fictional businesses with synthetic data. Try them directly in your browser.
 
 | Demo | What it does | Built with |
 |---|---|---|
-| **[Maya, dental receptionist](https://davesailabs.com/demos/clinicline)** | Answers calls for a fictional dental studio (Vervain Dental Studio): books, moves and cancels appointments in a real calendar, enforces the 1-hour policy and routes emergencies | Vapi, Cloudflare Workers, Google Calendar |
-| **[Sofia, Italian law studio](https://davesailabs.com/demos/studio-legale)** | Formal Italian (*Lei*) legal intake for a fictional Milan law firm: routes civil/criminal/family/labor matters, enforces GDPR consent & Milan *pausa pranzo*, refuses legal advice and streams a live dossier | Vapi, Azure Neural IT, Deepgram, Cloudflare Workers |
-| **[Solís, bilingual HVAC dispatch](https://davesailabs.com/demos/hvac-dispatch)** | Two-caller Spanish/English HVAC demo: customer intake (Lucía) + Spanish technician PIN-gated ETA confirmation (Carlos) with gas-leak 911 guardrail and zero false confirmations | Vapi, Azure Neural ES/EN, Cloudflare Workers |
-| **[SiteSage, e-commerce chatbot](https://davesailabs.com/demos/sitesage)** | Answers shopper questions with source citations, verifies order lookups, enforces return policies in code and blocks invented prices or unconfirmed claims | Gemini / Claude, BM25 retrieval, Cloudflare Pages Functions |
-| **[Site concierge](https://davesailabs.com)** | The chat and voice concierge on davesailabs.com: answers from the service catalogue, recommends a package and captures consented leads | Gemini / Claude, Vapi, Cloudflare Pages Functions |
+| **[Maya — dental voice receptionist](https://davesailabs.com/demos/clinicline/)** | Answers calls for a fictional dental clinic (*Vervain Dental Studio*): checks live availability, books, moves, and cancels appointments in Google Calendar, enforces the 1-hour notice policy in code, and routes emergencies | Gemini Live Native Audio, Cloudflare Pages Functions, Google Calendar |
+| **[Solís — bilingual dual-caller HVAC dispatch](https://davesailabs.com/demos/hvac-dispatch/)** | Two-caller Spanish/English HVAC voice demo: **Lucía** handles customer intake (ES/EN), emergency 911 gas-leak guardrail, and mandatory `$89` diagnostic fee disclosure; **Carlos** calls Spanish-speaking technicians with PIN-gated job handoff and live dispatch board ETA confirmation | Gemini Live Native Audio (ES/EN), Cloudflare Pages Functions, Google Calendar |
+| **[Sofia — Italian law studio receptionist](https://davesailabs.com/demos/studio-legale/)** | Formal Italian (*Lei*) legal intake for a fictional Milan firm (*Studio Legale Moretti & Associati*): routes civil/criminal/family/labor matters, enforces Milan office hours & *pausa pranzo*, collects email + explicit GDPR consent before booking, refuses unauthorized legal advice, and updates a live dossier | Gemini Live Native Audio (IT), Cloudflare Pages Functions, Google Calendar |
+| **[SiteSage — e-commerce AI chatbot](https://davesailabs.com/demos/sitesage/)** | Answers shopper questions with source citations, verifies customer details before order lookups, enforces return policies in code, and blocks invented prices or unconfirmed claims | Gemini / Claude, BM25 retrieval, Cloudflare Pages Functions |
+| **[Site concierge](https://davesailabs.com)** | Interactive chat concierge on davesailabs.com: grounded in the service catalogue, recommends the right package, and captures consented leads | Gemini / Claude, Cloudflare Pages Functions |
 
 ## Credentials
 
@@ -62,6 +62,7 @@ All five run on fictional businesses and synthetic data. Try them yourself.
 ## Tech stack
 
 ![Claude](https://img.shields.io/badge/Claude-0c1222?style=flat-square&logo=anthropic&logoColor=c9a55a)
+![Gemini Live](https://img.shields.io/badge/Gemini_Live_Audio-0c1222?style=flat-square&logo=google&logoColor=c9a55a)
 ![Agentforce](https://img.shields.io/badge/Salesforce_Agentforce-0c1222?style=flat-square)
 ![Vapi](https://img.shields.io/badge/Vapi_voice-0c1222?style=flat-square)
 ![Twilio](https://img.shields.io/badge/Twilio-0c1222?style=flat-square)
