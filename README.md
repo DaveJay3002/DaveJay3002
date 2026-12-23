@@ -35,6 +35,10 @@ All nine interactive demos are live, tested end-to-end, and run on fictional bus
 
 | Demo | What it does | Built with |
 |---|---|---|
+| **[DropPilot](https://davesailabs.com/demos/droppilot/)** | Try guided shopping and service booking on two example sites. | Website assistant |
+| **[LedgerLens](https://davesailabs.com/demos/ledgerlens/)** | Compare invoices, purchase orders, and delivery records, then send exceptions to review. | Finance and logistics sandbox |
+| **[OpsDeck](https://davesailabs.com/demos/opsdeck/)** | See how support permissions, refund approvals and workload routing fit together. | Support operations sandbox |
+| **[DealDesk](https://davesailabs.com/demos/dealdesk/)** | Preview quotes, apply discount limits and see how manager sign-off would work. | Salesforce workflow sandbox |
 | **[Fieldwork — CopilotKit UI-aware storefront](https://davesailabs.com/demos/guided-storefront/)** | Live React bags storefront connected directly to the LLM via CopilotKit v2 (`useAgentContext` + `useFrontendTool` + AG-UI 1.0): reads what’s on screen, filters live, highlights picks, compares bags side-by-side, manages a live shopping bag, and exposes a real-time AG-UI State Inspector | CopilotKit v2, AG-UI 1.0, React, Gemini, Cloudflare Pages Functions |
 | **[HelpHive — Salesforce Agentforce Service Console](https://davesailabs.com/demos/helphive/)** | Interactive Service Console simulator mirroring our deploy-ready SFDX Apex & Agent Script 1:1 (*BrightNest Appliances*): 20 KB articles, fail-closed email + serial verification gate, deterministic warranty & paid/free part ordering, and Critical `Safety_Team` escalation | Salesforce Agentforce (Apex/Flow architecture), Gemini, Cloudflare Pages Functions |
 | **[NightShift Ops — n8n reliability & chaos simulator](https://davesailabs.com/demos/nightshift/)** | Visual n8n execution graph (*Harbour & Pine Stays*) with live chaos controls: toggle PMS HTTP 500 outages to test 3× retries, Dead-Letter Queue parking & replay, Circuit Breaker trip, SHA-256 idempotency, and interactive Slack manager approvals | n8n, Gemini / Claude, Guardrail Engine, Cloudflare Pages Functions |
