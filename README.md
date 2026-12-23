@@ -15,7 +15,7 @@ Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hour
 | | |
 |---|---|
 | **Website** | [davesailabs.com](https://davesailabs.com): the site is the demo; talk to the concierge |
-| **Live Demos** | [Maya (Dental)](https://davesailabs.com/demos/clinicline/) · [Solís (Bilingual HVAC)](https://davesailabs.com/demos/hvac-dispatch/) · [Sofia (Italian Legal)](https://davesailabs.com/demos/studio-legale/) · [SiteSage (E-commerce)](https://davesailabs.com/demos/sitesage/) |
+| **Live Demos** | [Maya (Dental)](https://davesailabs.com/demos/clinicline/) · [Solís (HVAC)](https://davesailabs.com/demos/hvac-dispatch/) · [Sofia (Legal)](https://davesailabs.com/demos/studio-legale/) · [Fieldwork (CopilotKit)](https://davesailabs.com/demos/guided-storefront/) · [HelpHive (Agentforce)](https://davesailabs.com/demos/helphive/) · [NightShift (n8n)](https://davesailabs.com/demos/nightshift/) · [Agent Audit Lab](https://davesailabs.com/demos/agent-audit/) · [SiteSage](https://davesailabs.com/demos/sitesage/) |
 | **Email** | [jay@davesailabs.com](mailto:jay@davesailabs.com) |
 | **LinkedIn** | [linkedin.com/in/davejay3002](https://www.linkedin.com/in/davejay3002/) |
 
@@ -31,10 +31,14 @@ Based in Vadodara, India, with daily overlap with US, UK, EU and Australian hour
 
 ## Live demos
 
-All five are live, tested end-to-end, and run on fictional businesses with synthetic data. Try them directly in your browser.
+All nine interactive demos are live, tested end-to-end, and run on fictional businesses with synthetic data. Try them directly in your browser.
 
 | Demo | What it does | Built with |
 |---|---|---|
+| **[Fieldwork — CopilotKit UI-aware storefront](https://davesailabs.com/demos/guided-storefront/)** | Live React bags storefront connected directly to the LLM via CopilotKit v2 (`useAgentContext` + `useFrontendTool` + AG-UI 1.0): reads what’s on screen, filters live, highlights picks, compares bags side-by-side, manages a live shopping bag, and exposes a real-time AG-UI State Inspector | CopilotKit v2, AG-UI 1.0, React, Gemini, Cloudflare Pages Functions |
+| **[HelpHive — Salesforce Agentforce Service Console](https://davesailabs.com/demos/helphive/)** | Interactive Service Console simulator mirroring our deploy-ready SFDX Apex & Agent Script 1:1 (*BrightNest Appliances*): 20 KB articles, fail-closed email + serial verification gate, deterministic warranty & paid/free part ordering, and Critical `Safety_Team` escalation | Salesforce Agentforce (Apex/Flow architecture), Gemini, Cloudflare Pages Functions |
+| **[NightShift Ops — n8n reliability & chaos simulator](https://davesailabs.com/demos/nightshift/)** | Visual n8n execution graph (*Harbour & Pine Stays*) with live chaos controls: toggle PMS HTTP 500 outages to test 3× retries, Dead-Letter Queue parking & replay, Circuit Breaker trip, SHA-256 idempotency, and interactive Slack manager approvals | n8n, Gemini / Claude, Guardrail Engine, Cloudflare Pages Functions |
+| **[AI Agent Audit & Red-Team Workbench](https://davesailabs.com/demos/agent-audit/)** | Side-by-side live adversarial testing harness (6 attacks: fake 40% discounts, prompt extraction, unverified PII lookup, medical 911 triage, fake bookings, legal advice): Unguarded Prompt vs. Deterministic Guardrails, with automated pass/fail scoring and downloadable Markdown audit scorecards | Gemini, Automated Eval Harness, Cloudflare Pages Functions |
 | **[Maya — dental voice receptionist](https://davesailabs.com/demos/clinicline/)** | Answers calls for a fictional dental clinic (*Vervain Dental Studio*): checks live availability, books, moves, and cancels appointments in Google Calendar, enforces the 1-hour notice policy in code, and routes emergencies | Gemini Live Native Audio, Cloudflare Pages Functions, Google Calendar |
 | **[Solís — bilingual dual-caller HVAC dispatch](https://davesailabs.com/demos/hvac-dispatch/)** | Two-caller Spanish/English HVAC voice demo: **Lucía** handles customer intake (ES/EN), emergency 911 gas-leak guardrail, and mandatory `$89` diagnostic fee disclosure; **Carlos** calls Spanish-speaking technicians with PIN-gated job handoff and live dispatch board ETA confirmation | Gemini Live Native Audio (ES/EN), Cloudflare Pages Functions, Google Calendar |
 | **[Sofia — Italian law studio receptionist](https://davesailabs.com/demos/studio-legale/)** | Formal Italian (*Lei*) legal intake for a fictional Milan firm (*Studio Legale Moretti & Associati*): routes civil/criminal/family/labor matters, enforces Milan office hours & *pausa pranzo*, collects email + explicit GDPR consent before booking, refuses unauthorized legal advice, and updates a live dossier | Gemini Live Native Audio (IT), Cloudflare Pages Functions, Google Calendar |
@@ -61,6 +65,7 @@ All five are live, tested end-to-end, and run on fictional businesses with synth
 
 ## Tech stack
 
+![CopilotKit](https://img.shields.io/badge/CopilotKit_AG--UI-0c1222?style=flat-square)
 ![Claude](https://img.shields.io/badge/Claude-0c1222?style=flat-square&logo=anthropic&logoColor=c9a55a)
 ![Gemini Live](https://img.shields.io/badge/Gemini_Live_Audio-0c1222?style=flat-square&logo=google&logoColor=c9a55a)
 ![Agentforce](https://img.shields.io/badge/Salesforce_Agentforce-0c1222?style=flat-square)
